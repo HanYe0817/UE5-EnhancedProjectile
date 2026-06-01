@@ -1,0 +1,51 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Enhanced Projectile",
+	"Description": "StateTree-driven projectile framework for Unreal Engine with data-driven definitions, pooling, prediction validation, surface responses, samples, and editor simulation tooling.",
+	"Category": "Gameplay",
+	"CreatedBy": "HanYe0817",
+	"CreatedByURL": "https://github.com/HanYe0817",
+	"DocsURL": "https://github.com/HanYe0817/UE5-EnhancedProjectile#readme",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/HanYe0817/UE5-EnhancedProjectile/issues",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "EnhancedProjectile",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "EnhancedProjectileEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "StateTree",
+			"Enabled": true
+		},
+		{
+			"Name": "GameplayStateTree",
+			"Enabled": true
+		},
+		{
+			"Name": "PropertyBindingUtils",
+			"Enabled": true
+		},
+		{
+			"Name": "Iris",
+			"Enabled": true
+		},
+		{
+			"Name": "Niagara",
+			"Enabled": true
+		}
+	]
+}
